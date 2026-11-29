@@ -102,8 +102,8 @@ that the law says can't be taken away.
 
 ## 13. The rest
 
-This agreement is governed by the laws of **[TO BE CHOSEN: the state or country]**,
-without regard to its conflict of laws rules, and its courts have exclusive
+This agreement is governed by the laws of the United States of America, without regard
+to conflict of laws rules, and the courts of the United States have exclusive
 jurisdiction over any dispute about it, except where the law where you live says
 otherwise.
 
